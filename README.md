@@ -3,4 +3,4 @@
 
 ![QueenField](../main/debian.svg)
 
-**Distribution System for RTOS**
+**Distribution for RTOS**
